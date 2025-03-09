@@ -3,4 +3,4 @@ If the calibration page becomes invalid and the image colors appear incorrect, t
 
 1. Navigate to the calibration folder: `C:\ProgramData\Plustek\X-Mini`
 2. Delete the files `ShadingG.jpg` and `ShadingG.SHD`
-3. Perform the calibration again
+3. Perform the [calibration](./FAQ.-What-is-calibration%3F-How-to-do-it%3F) again
