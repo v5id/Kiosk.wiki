@@ -47,5 +47,56 @@ The EAD Code Definition provides information regarding what categories of aliens
 |-
 |A15
 |• V-1 Spouse of Lawful Permanent Resident<br/>• V-2 Minor unmarried child of Lawful Permanent Resident<br/>• V-3 Minor unmarried child of V-1 or V-2
+|-
+|A16
+|T-1 nonimmigrant (victims of severe form of trafficking)
+|-
+|A17
+|• Spouse of E-1/E-2 Treaty Trader/Investor<br/>• Spouse of E-3 specialty occupation professional from Australia
+|-
+|A18
+|L-2 spouse of an L-1 intracompany transfer (L-1: Individuals in the U.S. who have been transferred from a subsidiary, affiliate, or branch office overseas to the U.S. to work in an executive, managerial or specialized knowledge capacity
+|-
+|A19
+|U-1 nonimmigrant (victims of certain criminal activity)
+|-
+|A20
+|• U-2 spouse of U-1 aliens<br/>• U-3 children of U-1 aliens<br/>• U-4 parents of minor U-1 aliens (16 or under)<br/>• U-5 unmarried sibling under age 18 of U-1 alien under age 21
+|-
+|C01
+|Dependent of A-1 or A-2 foreign government official 
+|-
+|C02
+|Dependent of TECRO (Taipei Economic and Cultural Representative Office) E-1 nonimmigrant
+|-
+|C03A
+|Pre-completion OPT F-1 students
+|-
+|C03B
+|Post-completion OPT F-1 students
+|-
+|C03C
+|17 month extension for Science, Technology, Engineering, or Mathematics (STEM) OPT students
+|-
+|C03(ii)
+|F-1 student offered off-campus employment under the Sponsorship of Qualifying International Organization
+|-
+|C03(iii)
+|F-1 student seeking off-campus employment due to severe economic hardship
+|-
+|C04
+|Spouse or unmarried dependent child of G-1, G-3 or G-4 nonimmigrant (Representative of International Organization and their dependents)
+|-
+|C05
+|J-2 spouse or minor child of a J-1 exchange visitor
+|-
+|C06
+|M-1 student seeking practical training after completing studies
+|-
+|C07
+|Dependent of NATO-1 through NATO-7 nonimmigrant
+|-
+|C08
+|Asylum applicant (w/ pending asylum application) who filed for asylum on or after January 4, 1995
 
 |}
