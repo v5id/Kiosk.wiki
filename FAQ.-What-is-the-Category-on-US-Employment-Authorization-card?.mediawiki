@@ -1,0 +1,18 @@
+
+The EAD Code Definition provides information regarding what categories of aliens or classes of admission (COA) fall under the particular EAD code. Please also refer to the document entitled “Class of Admission (COA) Tables” located in online resources for additional information about categories of aliens.
+<img width="468" height="323" alt="image" src="https://github.com/user-attachments/assets/40db27fa-dfe5-4a57-a73c-5f6e1d3eb8d2" />
+
+{|
+!EAD Code 
+!EAD Code Definition
+|- 
+|A02 
+|A lawful temporary resident pursuant to sections 245A or 210 of the INA 
+|- 
+|A03
+|Refugee
+|-
+|A04
+|Paroled as refugee
+
+|}
