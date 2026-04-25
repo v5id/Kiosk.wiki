@@ -98,5 +98,56 @@ The EAD Code Definition provides information regarding what categories of aliens
 |-
 |C08
 |Asylum applicant (w/ pending asylum application) who filed for asylum on or after January 4, 1995
+|-
+|C09
+|Adjustment of status applicant
+|-
+|C10
+|• Nicaraguan Adjustment and Central American Relief Act (NACARA) section 203 applicants Applicant for suspension of deportation<br/>• Applicant for cancellation of removal
+|-
+|C11
+|An alien paroled into the United States in the public interest or temporarily for emergency reasons
+|-
+|C12
+|Spouse of an E-2 Commonwealth of the Northern Mariana Islands (CNMI) investor; eligible for employment in the CNMI only
+|-
+|C14
+|Alien granted deferred action
+|-
+|C16
+|Registry applicant based on continuous residence since January 1, 1972
+|-
+|C17(i)
+|B-1 nonimmigrant who is the personal or domestic servant of a nonimmigrant employer
+|-
+|C17(ii)
+|B-1 nonimmigrant domestic servant of a U.S. citizen
+|-
+|C17(iii)
+|B-1 nonimmigrant employed by foreign airline
+|-
+|C18
+|Alien with a final order of deportation/order of supervision;
+|-
+|C19
+|Temporary Protected Status applicant under 8 CFR 244.5
+|-
+|C20
+|Alien who has filed a completed legalization application for special agricultural workers
+|-
+|C22
+|Alien who has filed a completed legalization application under INA 245A
+|-
+|C24
+|LIFE legalization applicant
+|-
+|C25
+|• T-2 spouse of T-1, victim of trafficking<br/>• T-3 child of T-1<br/>• T-4 parent of T-1 (if T-1 is under age 21)
+|-
+|C31
+|• Principal beneficiary of an approved VAWA self-petition<br/>• Qualified child of a beneficiary of an approved VAWA self petition
+|-
+|C33
+|• An alien who has been granted Deferred Action for Childhood Arrivals (DACA)
 
 |}
