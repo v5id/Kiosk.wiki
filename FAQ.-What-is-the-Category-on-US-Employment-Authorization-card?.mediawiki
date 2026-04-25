@@ -14,5 +14,38 @@ The EAD Code Definition provides information regarding what categories of aliens
 |-
 |A04
 |Paroled as refugee
+|-
+|A05
+|Asylee (granted asylum)
+|-
+|A06
+|• K-1 nonimmigrant fiancé(e) of U.S. citizen (USC)<br/>• K-2 child of K-1
+|-
+|A07
+|• N-8 Parent of international organization employee granted permanent residence<br/>• N-9 Dependent Child of international organization employee granted permanent residence
+|-
+|A08
+|Citizen of Micronesia, the Marshall Islands or Palau admitted as a nonimmigrant
+|-
+|A09
+|• K-3 nonimmigrant spouse of USC<br/>• K-4 child of K-3
+|-
+|A10
+|Granted Withholding of Deportation or Removal
+|-
+|A11
+|Deferred Enforced Departure (DED)
+|-
+|A12
+|Temporary Protected Status (TPS) granted under 8 CFR 244.12
+|-
+|A13
+|IMMACT Family Unity beneficiary (Section 301 of the Immigration Act of 1990)
+|-
+|A14
+|LIFE Act Family Unity beneficiary (Section 1504 of the Legal Immigrant Family Equity (LIFE) Act Amendments)
+|-
+|A15
+|• V-1 Spouse of Lawful Permanent Resident<br/>• V-2 Minor unmarried child of Lawful Permanent Resident<br/>• V-3 Minor unmarried child of V-1 or V-2
 
 |}
