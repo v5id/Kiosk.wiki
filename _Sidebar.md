@@ -1,7 +1,7 @@
 * [**Wiki Home**](./)
 * [**FAQ**](./FAQ)
     * [What is calibration? How to do it?](./FAQ.-What-is-calibration%3F-How-to-do-it%3F)
-    * [What is the Category on US Employment Authorization card?](./FAQ. What is the Category on US Employment Authorization card?)
+    * [What is the Category on US Employment Authorization card?](./FAQ.-What-is-the-Category-on-US-Employment-Authorization-card%3F)
 * [**Tech**](./Tech)
     * [Run Kiosk in Debug mode](./Tech.-Run-Kiosk-in-Debug-mode)
     * [Remove Invalid Calibration Page](./Tech.-Remove-Invalid-Calibration-Page)
