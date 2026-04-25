@@ -1,5 +1,5 @@
 
-The EAD Code Definition provides information regarding what categories of aliens or classes of admission (COA) fall under the particular EAD code. Please also refer to the document entitled “Class of Admission (COA) Tables” located in online resources for additional information about categories of aliens.
+The EAD Code Definition provides information regarding what categories of aliens or classes of admission (COA) fall under the particular EAD code. Please also refer to the document entitled “Class of Admission (COA) Tables” located in online resources for additional information about categories of aliens.<br/>
 <img width="468" height="323" alt="image" src="https://github.com/user-attachments/assets/40db27fa-dfe5-4a57-a73c-5f6e1d3eb8d2" />
 
 {|
