@@ -2,24 +2,18 @@
 The EAD Code Definition provides information regarding what categories of aliens or classes of admission (COA) fall under the particular EAD code. Please also refer to the document entitled “Class of Admission (COA) Tables” located in online resources for additional information about categories of aliens.<br/>
 <img width="468" height="323" alt="image" src="https://github.com/user-attachments/assets/40db27fa-dfe5-4a57-a73c-5f6e1d3eb8d2" />
 
-{|
-!EAD Code 
-!EAD Code Definition
+{| 
+!EAD Code !!EAD Code Definition
 |- 
-|A02 
-|A lawful temporary resident pursuant to sections 245A or 210 of the INA 
+| A02 || A lawful temporary resident pursuant to sections 245A or 210 of the INA 
 |- 
-|A03
-|Refugee
+|A03 ||Refugee
 |-
-|A04
-|Paroled as refugee
+|A04 ||Paroled as refugee
 |-
-|A05
-|Asylee (granted asylum)
+|A05 ||Asylee (granted asylum)
 |-
-|A06
-|• K-1 nonimmigrant fiancé(e) of U.S. citizen (USC)<br/>• K-2 child of K-1
+|A06 ||• K-1 nonimmigrant fiancé(e) of U.S. citizen (USC)<br/>• K-2 child of K-1
 |-
 |A07
 |• N-8 Parent of international organization employee granted permanent residence<br/>• N-9 Dependent Child of international organization employee granted permanent residence
