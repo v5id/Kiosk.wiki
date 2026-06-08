@@ -5,3 +5,4 @@
 * [**Tech**](./Tech)
     * [Run Kiosk in Debug mode](./Tech.-Run-Kiosk-in-Debug-mode)
     * [Remove Invalid Calibration Page](./Tech.-Remove-Invalid-Calibration-Page)
+    * [Bluetooth-&-2.4G-2D-Wireless-Barcode-Scanner-(YN%E2%80%90M9D)](./Bluetooth-&-2.4G-2D-Wireless-Barcode-Scanner-(YN%E2%80%90M9D))
