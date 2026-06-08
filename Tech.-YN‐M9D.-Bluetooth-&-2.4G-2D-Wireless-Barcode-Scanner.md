@@ -18,18 +18,29 @@ Change communication mode to 2.4G<br/>
 </p>
 Scan the "Match" setup barcode below. The scanner will then connect to the receiver:
 <p align="center" >
-<img width="193" height="189" alt="image" src="https://github.com/user-attachments/assets/f31ae0e1-c9ed-4798-8e06-f8cfdff16123" />
+<img width="160" height="158" alt="image" src="https://github.com/user-attachments/assets/f31ae0e1-c9ed-4798-8e06-f8cfdff16123" />
 </p>
 You should see: <strong>2.4G Mode | Dongle-VCOM</strong><br/>
 
 ## Scan Driver License 2D barcode (PDF417)
-To avoid invalid scans and unnecessary charges, you should disable all 1D barcodes:  
-<img width="1111" height="336" alt="image" src="https://github.com/user-attachments/assets/09d93088-1858-427a-8a37-41aa457323cc" /><br/>
+To avoid invalid scans and unnecessary charges, you should disable all 1D barcodes:
+<p align="center" >
+<img width="160" height="159" alt="image" src="https://github.com/user-attachments/assets/a5142bca-c8c0-4baf-b95c-4f35f07862ee" /><br/>
+<strong>Forbid</strong>
+</p>
+To restore all 1D barcodes:
+<p align="center" >
+<img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/3c36a9f3-4ceb-4cb5-bb1b-e201978d40b2" />
+<br/>
+<strong>Allow</strong>
+</p>
+<br/>
 
 ## Instant upload mode.
 Your scanner should be only in the "Instant upload mode". Upload the scanned barcode data to the receiving end immediately:<br/>
 <p align="center" >
-<img width="184" height="183" alt="image" src="https://github.com/user-attachments/assets/12292661-780a-47b2-8198-669c622bdb73" />
+<img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/12292661-780a-47b2-8198-669c622bdb73" /><br/>
+<strong>Instant Upload</strong>
 </p>
 
 
