@@ -11,7 +11,7 @@ To set up your scanner, first ensure that it is configured with the factory defa
 <br/>
 <strong>Restore All Barcodes</strong>
 
-### Setup scanner for COM interface
+### Setup scanner for 2.4G COM interface
 Change communication mode to 2.4G<br/>
 <p align="center" >
 <img width="200" height="203" alt="image" src="https://github.com/user-attachments/assets/976ecce4-c23f-486f-bcf3-c100f38c90b6" />
@@ -21,6 +21,18 @@ Scan the "Match" setup barcode below. The scanner will then connect to the recei
 <img width="160" height="158" alt="image" src="https://github.com/user-attachments/assets/f31ae0e1-c9ed-4798-8e06-f8cfdff16123" />
 </p>
 You should see: <strong>2.4G Mode | Dongle-VCOM</strong><br/>
+
+### Setup scanner for Bluetooth HID interface
+Change communication mode to Bluetooth HID<br/>
+<p align="center" >
+<img width="160" height="161" alt="image" src="https://github.com/user-attachments/assets/9cd22fa9-e534-4cf3-bfc5-4c5296c36ea9" /><br/>
+<strong>Bluetooth mode</strong><br/>
+</p>
+Setup HID keyboard (default)<br/>
+<p align="center" >
+<img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/1416fd38-e287-41f7-bb6c-26fa51eb9057" /><br/>
+<strong>HID Keyboard*</strong><br/>
+</p>
 
 ## Scan Driver License 2D barcode (PDF417)
 To avoid invalid scans and unnecessary charges, you should disable all 1D barcodes:
