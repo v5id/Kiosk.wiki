@@ -34,6 +34,7 @@ Setup SPP Mode<br/>
 <br/>
 <strong>SPP Mode</strong><br/>
 </p>
+<strong>Important:</strong> If you are using Bluetooth mode, be sure to remove the 2.4 GHz dongle from your computer before connecting the scanner.<br/>
 
 ## Scan Driver License 2D barcode (PDF417)
 To avoid invalid scans and unnecessary charges, you should disable all 1D barcodes:
