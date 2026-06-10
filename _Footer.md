@@ -1,1 +1,1 @@
-Copyright © 2025 [V5iD](https://v5id.com/), Inc. All rights reserved. V5iD® is a [registered service mark](https://v5id.com/docs/V5iD-Registration-Certificate-98100521.pdf) of V5iD, Inc.
+Copyright © 2026 [V5iD](https://v5id.com/), Inc. All rights reserved. V5iD® is a [registered service mark](https://v5id.com/docs/V5iD-Registration-Certificate-98100521.pdf) of V5iD, Inc.
