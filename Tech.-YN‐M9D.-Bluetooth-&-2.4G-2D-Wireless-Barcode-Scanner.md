@@ -22,6 +22,19 @@ Scan the "Match" setup barcode below. The scanner will then connect to the recei
 </p>
 You should see: <strong>2.4G Mode | Dongle-VCOM</strong><br/>
 
+### Setup scanner for Bluetooth SPP interface
+Change communication mode to Bluetooth<br/>
+<p align="center" >
+<img width="160" height="161" alt="image" src="https://github.com/user-attachments/assets/9cd22fa9-e534-4cf3-bfc5-4c5296c36ea9" /><br/>
+<strong>Bluetooth mode</strong><br/>
+</p>
+Setup SPP Mode<br/>
+<p align="center" >
+<img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/dc4f50e3-c5a7-40cb-a14b-2717c3ed97c6" />
+<br/>
+<strong>SPP Mode</strong><br/>
+</p>
+
 ## Scan Driver License 2D barcode (PDF417)
 To avoid invalid scans and unnecessary charges, you should disable all 1D barcodes:
 <p align="center" >
