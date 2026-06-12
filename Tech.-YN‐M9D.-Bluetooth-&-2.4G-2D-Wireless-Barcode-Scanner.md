@@ -1,16 +1,24 @@
 # This article is for the YN M9D scanner.
 <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/9465bc88-29c4-4836-b19c-8e901e8bd43b" />
+
+## Factory Default Configuration
+If your scanner will stop working, reset your scanner to the <strong>Factory Default Configuration</strong> 
+<p align="center" >
+<img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/dbf63f7f-1a75-40c8-a338-05b4578eeea6" /><br/>
+<strong>Factory default setting</strong><br/>
+</p>
   
 ## Scanner setup
 To set up your scanner, first ensure that it is configured with the factory default settings. Scan the barcode below:<br/>
 <p align="center" >
 <img width="161" height="161" style="display: block; margin: 0 auto;" alt="image" src="https://github.com/user-attachments/assets/36572bce-fba7-4bc3-b8c8-7b35e1319565" /><br/>
 <strong>Restore defaults</strong><br/>
+</p>
 <p align="center" >
 <img width="158" height="160" alt="image" src="https://github.com/user-attachments/assets/e497e589-dd98-458e-a5e3-8183fa4f02ab" />
 <br/>
 <strong>Restore All Barcodes</strong>
-
+</p>
 ### Setup scanner for 2.4G COM interface
 V5iD recommend to use 2.4G mode on Windows and avoid any other mode. To change communication mode to 2.4G scan QR code below.<br/>
 <p align="center" >
