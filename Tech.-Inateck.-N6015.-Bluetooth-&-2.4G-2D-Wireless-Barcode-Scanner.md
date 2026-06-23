@@ -8,6 +8,8 @@
 | :-----------: | :--: | :-------------: | :--: | :-------------: |
 | <img width="141" height="143" alt="image" src="https://github.com/user-attachments/assets/3a91cfcf-1c67-4d26-a85c-95d0dd9403dd" /> | >>> | <img width="141" height="141" alt="image" src="https://github.com/user-attachments/assets/7e25a033-f94f-439f-8bd6-7a56587d40db" /> | >>> | <img width="143" height="141" alt="image" src="https://github.com/user-attachments/assets/e40977b8-b55b-412d-ba1c-cb4a5a693190" /> |
 
+**Important**: When you reset the scanner and you previously connected as "HPRT-xxxx" you should remove it from Bluetooth device list. It should be added as "NANO-260D-xxxx" 
+
 ## Scanner setup
 To set up your scanner, first ensure that it is configured with the factory default settings. The scanner should be in Bluetooth GATT Mode before you can connect it. Scan the barcode below from left to right:
 
