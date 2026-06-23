@@ -17,3 +17,9 @@ To set up your scanner, first ensure that it is configured with the factory defa
 | :-----------: | :--: | :-------------: | :--: | :-------------: |
 | <img width="141" height="143" alt="image" src="https://github.com/user-attachments/assets/3a91cfcf-1c67-4d26-a85c-95d0dd9403dd" /> | >>> | <img width="141" height="141" alt="image" src="https://github.com/user-attachments/assets/e1fb33e0-e441-47e9-9604-419233598322" /> | >>> | <img width="143" height="141" alt="image" src="https://github.com/user-attachments/assets/e40977b8-b55b-412d-ba1c-cb4a5a693190" /> |
 
+### Disable 1D barcodes
+On ID you may find some additional barcodes that you should disable before using the product.
+
+| Enter Setup |      | Disable Code 128 |      | Disable Code 39 |      | Exit and Save |
+| :---------: | :--: | :--------------: | :--: | :-------------: | :--: | :-----------: |
+| <img width="141" height="143" alt="image" src="https://github.com/user-attachments/assets/3a91cfcf-1c67-4d26-a85c-95d0dd9403dd" /> | >>> | <img width="141" height="141" alt="image" src="https://github.com/user-attachments/assets/a69e9007-10f9-486c-b405-dedadcc25887" /> | >>> |  <img width="141" height="141" alt="image" src="https://github.com/user-attachments/assets/610569b7-37cc-4e61-a105-2b7d31a7da7d" /> | >>> | <img width="143" height="141" alt="image" src="https://github.com/user-attachments/assets/e40977b8-b55b-412d-ba1c-cb4a5a693190" /> |  
