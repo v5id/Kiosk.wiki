@@ -19,6 +19,7 @@ To set up your scanner, first ensure that it is configured with the factory defa
 <br/>
 <strong>Restore All Barcodes</strong>
 </p>
+
 ### Setup scanner for 2.4G COM interface
 V5iD recommend to use 2.4G mode on Windows and avoid any other mode. To change communication mode to 2.4G scan QR code below.<br/>
 <p align="center" >
