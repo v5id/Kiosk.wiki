@@ -9,7 +9,7 @@ If your scanner will stop working, reset your scanner to the <strong>Factory Def
 </p>
 
 ## Scanner setup
-To set up your scanner, first ensure that it is configured with the factory default settings. Scan the barcode below:<br/>
+To set up your scanner, first ensure that it is configured with the factory default settings. We support only two Bluetooth mode: BLE and SPP. Scan the barcode below:<br/>
 <p align="center" >
 
 
