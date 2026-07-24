@@ -6,3 +6,4 @@
     * [Run Kiosk in Debug mode](./Tech.-Run-Kiosk-in-Debug-mode)
     * [Remove Invalid Calibration Page](./Tech.-Remove-Invalid-Calibration-Page)
     * [YN‐M9D. Bluetooth-&-2.4G-2D-Wireless-Barcode-Scanner](./Tech.-YN‐M9D.-Bluetooth-&-2.4G-2D-Wireless-Barcode-Scanner)
+    * [Tera HW0009 Scanner Setup Guide](./Tech.-Tera.-HW0009-Wireless-Barcode-Scanner)
